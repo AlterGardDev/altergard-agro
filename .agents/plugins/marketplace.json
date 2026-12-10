@@ -1,0 +1,20 @@
+{
+  "name": "altergard",
+  "interface": {
+    "displayName": "AlterGard"
+  },
+  "plugins": [
+    {
+      "name": "altergard-agro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/altergard-agro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

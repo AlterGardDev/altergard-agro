@@ -1,0 +1,19 @@
+{
+  "name": "altergard",
+  "owner": {
+    "name": "AlterGard",
+    "url": "https://studio.altergard.com"
+  },
+  "metadata": {
+    "description": "Agro plugins for AlterGard Studio."
+  },
+  "plugins": [
+    {
+      "name": "altergard-agro",
+      "source": "./plugins/altergard-agro-claude",
+      "description": "Use Agro with your open AlterGard projects.",
+      "version": "0.1.4",
+      "category": "development"
+    }
+  ]
+}

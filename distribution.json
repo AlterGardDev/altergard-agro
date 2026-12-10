@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/AlterGardDev/altergard-agro",
+  "versions": {
+    "codex": "0.5.7+codex.20261210100841",
+    "claude": "0.1.4"
+  },
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "bytes": 379,
+      "sha256": "cbae648d10f3588c2dc3539a96413f8383ca58c36ef7800e754f395d1b4ed4dc"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "bytes": 429,
+      "sha256": "aa751081bac40d1c290a56f54265ef6a5f7e445b2f535f48f27cd699b7a4ce53"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 32,
+      "sha256": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651"
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "bytes": 283,
+      "sha256": "e2c5cde17d7191008d96f5dd5add7ebd1e766ed47954a8efac8ddbcd60ebcbfc"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "211d2fd9dfd09b89a9b244a5d0a0e0af7e16823af69e84db8126a335037d455d"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 193,
+      "sha256": "93ed8db82abf031e826fe4e79f197b6b25e2098cbb2d6b37926bd34cd1e12272"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/.claude-plugin/plugin.json",
+      "bytes": 610,
+      "sha256": "f5de9a6ca770e627b3d43b196fde3dd272028d2733c4e8179a126c919ee04b95"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/.mcp.json",
+      "bytes": 156,
+      "sha256": "461f5f0ce6741e87ed9b5f07deebf10cf84d86989f91bd2f61b2a988fed5eea5"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/assets/icon.png",
+      "bytes": 29495,
+      "sha256": "3da78e88cb7ddca367d19210a66954b499f1da9819de0e19f51868f1f67250c0"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/README.md",
+      "bytes": 622,
+      "sha256": "38cced35dd14584edbb9c6298b5229cf68fe6d984100efdaa1aec47fb66e990b"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/check-concept-sheet.mjs",
+      "bytes": 2593,
+      "sha256": "c38da895ecc61eb955abc8ab2c9a64079552946e4e567335c4b89c9c156b77dc"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/check-screen-proposal.mjs",
+      "bytes": 3085,
+      "sha256": "80acd38b06cf0a5cf4ce633b3475c4747c39ba5fee317b50e4b7135a8a1a9022"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/level-design-foundations.md",
+      "bytes": 4444,
+      "sha256": "c0e1e96ea0eae4e32794068b23b0e9f1dc5bf0545044e66f81dc2d9801c4dd40"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/live-link-authoring-and-test.md",
+      "bytes": 7376,
+      "sha256": "eec94a5913daa1c0c21c451a10ececb3bdac6a4eb4cc2ab4613c9ed0d44f4f90"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/live-link-capabilities.md",
+      "bytes": 43128,
+      "sha256": "66ff5f0abab2d2906ddf2c011cec89692fed8ee7a2616db2ab223108a2ce1c06"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/live-link-export-repair.md",
+      "bytes": 2018,
+      "sha256": "1b49a7448c9e6421e903e73d1ef5b5fa79d73f2dea8e1af21367d279402e84b9"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/references/live-link-screen-proposal.md",
+      "bytes": 6159,
+      "sha256": "5b749d45559755b532c03fe4a40ba430aa667d297d803ec976ef30ae9504ec2b"
+    },
+    {
+      "path": "plugins/altergard-agro-claude/skills/use-altergard-agro/SKILL.md",
+      "bytes": 15952,
+      "sha256": "e6067b948f6ba3898075f270b307c1fa3ec11b09f2faaeb60403668cfe878e15"
+    },
+    {
+      "path": "plugins/altergard-agro/.codex-plugin/plugin.json",
+      "bytes": 1276,
+      "sha256": "4f3fd7886dbcda51c9e61ecc814ebcdbfb1db1003df371e081d1889103f1fe6e"
+    },
+    {
+      "path": "plugins/altergard-agro/.mcp.json",
+      "bytes": 156,
+      "sha256": "461f5f0ce6741e87ed9b5f07deebf10cf84d86989f91bd2f61b2a988fed5eea5"
+    },
+    {
+      "path": "plugins/altergard-agro/assets/icon.png",
+      "bytes": 29495,
+      "sha256": "3da78e88cb7ddca367d19210a66954b499f1da9819de0e19f51868f1f67250c0"
+    },
+    {
+      "path": "plugins/altergard-agro/hooks/hooks.json",
+      "bytes": 704,
+      "sha256": "df0ac144a10bec959494b74833cb6f643188954cfada61ef839fdc59afd9dc29"
+    },
+    {
+      "path": "plugins/altergard-agro/hooks/launcher-state.mjs",
+      "bytes": 1108,
+      "sha256": "6056b81689402c1099f0bd551d35f5ece40e2dd5c8cb85ee8fa4b7e57471e23b"
+    },
+    {
+      "path": "plugins/altergard-agro/hooks/start-agro-companion.mjs",
+      "bytes": 8753,
+      "sha256": "4954335d75b321b26d5b50f745e3e5683d853e09d040aebbb8ff6906b7bfb795"
+    },
+    {
+      "path": "plugins/altergard-agro/README.md",
+      "bytes": 809,
+      "sha256": "9df4f48efeb2875fd8363d8fa28c03dc0f8dffc8c3b9906d7f926c91174204ff"
+    },
+    {
+      "path": "plugins/altergard-agro/runtime/agro-companion.mjs",
+      "bytes": 95615,
+      "sha256": "9f46bd393aa4c56163308291041b547d66b042113fa3067880137e631050a579"
+    },
+    {
+      "path": "plugins/altergard-agro/runtime/live-link-agro-capability-index-v1.json",
+      "bytes": 59233,
+      "sha256": "25e10b35e395545d46265b2e8d1e5389373bbcbb65089f5a843c3f34d20f76f4"
+    },
+    {
+      "path": "plugins/altergard-agro/runtime/ports.json",
+      "bytes": 6412,
+      "sha256": "6940fd6fe096310de8fd77f4a18dcc1b875ffe12fd7561c63a4775a6634e4b70"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/check-concept-sheet.mjs",
+      "bytes": 2593,
+      "sha256": "c38da895ecc61eb955abc8ab2c9a64079552946e4e567335c4b89c9c156b77dc"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/check-screen-proposal.mjs",
+      "bytes": 3085,
+      "sha256": "80acd38b06cf0a5cf4ce633b3475c4747c39ba5fee317b50e4b7135a8a1a9022"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/level-design-foundations.md",
+      "bytes": 4444,
+      "sha256": "c0e1e96ea0eae4e32794068b23b0e9f1dc5bf0545044e66f81dc2d9801c4dd40"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/live-link-authoring-and-test.md",
+      "bytes": 7376,
+      "sha256": "eec94a5913daa1c0c21c451a10ececb3bdac6a4eb4cc2ab4613c9ed0d44f4f90"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/live-link-capabilities.md",
+      "bytes": 43128,
+      "sha256": "66ff5f0abab2d2906ddf2c011cec89692fed8ee7a2616db2ab223108a2ce1c06"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/live-link-export-repair.md",
+      "bytes": 2018,
+      "sha256": "1b49a7448c9e6421e903e73d1ef5b5fa79d73f2dea8e1af21367d279402e84b9"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/references/live-link-screen-proposal.md",
+      "bytes": 6159,
+      "sha256": "5b749d45559755b532c03fe4a40ba430aa667d297d803ec976ef30ae9504ec2b"
+    },
+    {
+      "path": "plugins/altergard-agro/skills/use-altergard-agro/SKILL.md",
+      "bytes": 15952,
+      "sha256": "e6067b948f6ba3898075f270b307c1fa3ec11b09f2faaeb60403668cfe878e15"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3667,
+      "sha256": "7e3899b3d106230e79f2936bac7260f7b6a2986f0f32af83e6fc40a30acbbf77"
+    },
+    {
+      "path": "scripts/verify.mjs",
+      "bytes": 1496,
+      "sha256": "984bc5adb0a638af4eb418bf49a0c7cd947970fbc06df2059f0a269ecfd75cc6"
+    }
+  ]
+}

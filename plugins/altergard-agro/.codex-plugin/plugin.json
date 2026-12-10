@@ -1,0 +1,38 @@
+{
+  "name": "altergard-agro",
+  "version": "0.5.7+codex.20261210100841",
+  "description": "Run Agro inside Studio with Codex and safely operate active AlterGard product sessions.",
+  "author": {
+    "name": "AlterGard",
+    "url": "https://studio.altergard.com"
+  },
+  "homepage": "https://studio.altergard.com",
+  "repository": "https://github.com/AlterGardDev/altergard-agro",
+  "keywords": [
+    "altergard",
+    "agro",
+    "studio",
+    "live-link",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agro by AlterGard",
+    "shortDescription": "Power Agro in Studio and operate active AlterGard tools from Codex.",
+    "longDescription": "Use the ChatGPT-authenticated Codex runtime inside Studio's Agro chat, or connect a Codex chat to active Studio sessions through Agro's canonical MCP registry.",
+    "developerName": "AlterGard",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Interactive"
+    ],
+    "websiteURL": "https://studio.altergard.com",
+    "defaultPrompt": [
+      "List my active AlterGard Studio sessions.",
+      "Open Host UI in my active Live Link project.",
+      "Select my active Live Link project and summarize it."
+    ],
+    "brandColor": "#F2D200"
+  },
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "altergard-agro": {
+      "type": "http",
+      "url": "https://uoirqglqfozzmvocmyjk.supabase.co/functions/v1/agro-mcp"
+    }
+  }
+}
