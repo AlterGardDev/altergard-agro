@@ -38,7 +38,7 @@ codex plugin list --json
 
 Verifica que aparece `altergard-agro@altergard`, instalado y habilitado. Después indica a la persona que abra una conversación nueva para cargar las herramientas y la skill.
 
-Para usar también el chat de Agro integrado dentro de Studio, el paquete incluye el Companion local de Codex. Ese modo necesita Node.js 20 o superior, Codex disponible en PATH y que la persona revise y confíe en los hooks mediante el flujo normal de Codex.
+El paquete conserva el Companion local de Codex para compatibilidad con versiones anteriores. El conector actual de Studio no lo inicia ni lo necesita: la conversación ocurre en tu agente externo. Los hooks del paquete se revisan y autorizan mediante el flujo normal de Codex; el Companion requiere Node.js 20 o superior y Codex disponible en PATH.
 
 ## 2B. Claude Code
 
@@ -109,7 +109,7 @@ Distingue el resultado:
 - **Proyecto conectado:** Agro encontró y seleccionó la sesión correcta.
 - **Lectura verificada:** una herramienta de Agro devolvió información del proyecto.
 
-Para modificar contenido, utiliza únicamente las herramientas publicadas por Agro. Las operaciones persistentes siguen la previsualización y aprobación de Studio, salvo un alcance de autonomía autorizado allí. Esta instalación no autoriza publicar proyectos, modificar membresías ni cambiar facturación.
+Para modificar contenido, utiliza únicamente las herramientas publicadas por Agro. En el conector de Studio, los cambios compatibles se validan y aplican automáticamente, sin una confirmación adicional dentro de Agro. Se mantienen los permisos de la cuenta y del proyecto y las validaciones del producto. Las instrucciones se dan en tu agente externo; el panel de Studio muestra la conexión. Instalar el plugin no concede permisos para publicar proyectos, modificar membresías ni cambiar facturación.
 
 Al terminar, informa qué cliente utilizaste, la versión instalada, los pasos verificados y cualquier acción pendiente de la persona.
 

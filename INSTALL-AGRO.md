@@ -38,7 +38,7 @@ codex plugin list --json
 
 Verify that `altergard-agro@altergard` appears as installed and enabled. Then ask the person to start a new conversation to load the tools and skill.
 
-The package also includes the local Codex Companion for Agro's embedded chat in Studio. That mode requires Node.js 20 or later, Codex available on PATH, and the person to review and trust the hooks through Codex's normal flow.
+The package retains the local Codex Companion for compatibility with earlier versions. Studio's current connector neither starts nor requires it: the conversation happens in your external agent. Review and authorize the package hooks through Codex's normal flow; the Companion requires Node.js 20 or later and Codex available on PATH.
 
 ## 2B. Claude Code
 
@@ -109,7 +109,7 @@ Distinguish the results:
 - **Project connected:** Agro found and selected the correct session.
 - **Read verified:** an Agro tool returned information about the project.
 
-To modify content, use only the tools published by Agro. Persistent operations follow Studio's preview and approval flow, except within a scope of autonomy authorized there. This installation does not authorize publishing projects, changing memberships or modifying billing.
+To modify content, use only the tools published by Agro. Studio's connector validates and applies supported changes automatically, without an additional confirmation inside Agro. Account and project permissions and product validation still apply. Give instructions in your external agent; the Studio panel shows the connection. Installing the plugin does not grant permission to publish projects, change memberships or modify billing.
 
 When finished, report which client you used, the installed version, the steps verified and any action still required from the person.
 
