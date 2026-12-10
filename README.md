@@ -38,9 +38,10 @@ codex plugin add altergard-agro@altergard
 
 Abre una nueva conversación y completa la autorización de AlterGard cuando
 Codex la solicite (si hace falta, ejecuta codex mcp login altergard-agro). Para
-usar además el chat integrado en Studio, revisa y confía en los hooks del
-plugin: necesitan Node.js 20+ y Codex en PATH. El companion solo escucha en
-loopback y usa el login normal de ChatGPT; no requiere una API key de OpenAI.
+esta versión, conversa en tu agente externo: Studio muestra la conexión y
+aplica los cambios compatibles automáticamente tras validarlos. El paquete
+conserva hooks y companion para compatibilidad; sus hooks se revisan en Codex,
+y el companion requiere Node.js 20+ y Codex en PATH.
 
 ## Claude app / claude.ai
 
@@ -58,7 +59,7 @@ La disponibilidad depende de la configuración de tu cliente u organización.
 1. Entra a https://studio.altergard.com con la misma cuenta de AlterGard.
 2. Abre el producto y proyecto; en Agro selecciona **Use this tab**.
 3. Mantén la pestaña abierta y pide al asistente: «Identifica mi proyecto abierto y resume qué puedes hacer».
-4. Revisa en Studio las modificaciones antes de aprobarlas. Un alcance de autonomía solo aplica si tú lo autorizas allí.
+4. Los cambios compatibles se validan y aplican automáticamente en Studio, con tus permisos del proyecto.
 
 Necesitas los permisos del proyecto y acceso a la herramienta que quieras usar.
 El plugin no concede membresías, licencias ni acceso a proyectos ajenos.
