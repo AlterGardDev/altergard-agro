@@ -2,6 +2,8 @@
 
 Comparte este archivo con tu asistente y pídele: **«Instala Agro siguiendo estas instrucciones»**.
 
+[English](INSTALL-AGRO.md)
+
 ## Objetivo para el asistente
 
 Instala el plugin oficial de Agro en el cliente que está usando la persona y comprueba su disponibilidad. Usa exclusivamente la distribución pública:
