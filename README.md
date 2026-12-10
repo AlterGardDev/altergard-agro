@@ -1,6 +1,6 @@
 # Agro by AlterGard
 
-**Para compartir con tu asistente:** [Instrucciones de instalación para Codex y Claude](INSTALAR-AGRO.md).
+**Share with your assistant:** [English installation guide](INSTALL-AGRO.md) · [Guía de instalación en español](INSTALAR-AGRO.md).
 
 Connect Claude or Codex to your open AlterGard Studio projects.
 This public distribution contains only the client plugins, their portable skill

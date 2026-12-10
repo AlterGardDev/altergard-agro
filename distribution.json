@@ -28,8 +28,13 @@
     },
     {
       "path": "INSTALAR-AGRO.md",
-      "bytes": 5899,
-      "sha256": "4be250d6a18e73e60427cc212ea6fb5278b04031c82c368b0db2c7f805bc3dbb"
+      "bytes": 5927,
+      "sha256": "5b2df2c099481b307daa1176171cddfd63a3fa9e81fb41112e1fe27839f6f494"
+    },
+    {
+      "path": "INSTALL-AGRO.md",
+      "bytes": 5525,
+      "sha256": "dfcfe72723db5cef0ddfe69d5d12c25b3b8a5e9624913c54f0fe61f5620ac61b"
     },
     {
       "path": "LICENSE",
@@ -193,8 +198,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3776,
-      "sha256": "3d12d20be7798bab2297806e8140d041397ec3844f97b8f2aa7a63b2e219642e"
+      "bytes": 3803,
+      "sha256": "e127119855e245d43f562dd4c603e7c2ea77dc1127d98dfef2cb2c68fb8e84a0"
     },
     {
       "path": "scripts/verify.mjs",
