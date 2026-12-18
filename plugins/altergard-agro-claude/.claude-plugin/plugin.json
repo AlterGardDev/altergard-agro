@@ -1,6 +1,6 @@
 {
   "name": "altergard-agro",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Operate open AlterGard Studio sessions (Map Molder, Live Link, Asset Alchemist) from Claude through Agro's hosted MCP server, with your AlterGard account.",
   "author": {
     "name": "AlterGard",

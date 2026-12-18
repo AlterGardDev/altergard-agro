@@ -1,5 +1,5 @@
 {
-  "adapterVersion": "0.44.0",
+  "adapterVersion": "0.46.0",
   "capabilities": [
     {
       "behavior": {
@@ -253,6 +253,39 @@
       "name": "live_link__get_diagnostics",
       "ownerToolCode": "live-link",
       "title": "Get diagnostics",
+      "toolVersion": 1
+    },
+    {
+      "behavior": {
+        "approval": "inherit",
+        "effect": "none",
+        "permission": "read",
+        "preview": "none"
+      },
+      "description": "Compile the saved default Viewer UI experience for publication and return exact export diagnostics. Requires a clean Cloud workspace and Game author access. Does not save project or asset metadata, submit, approve, publish, or issue a commit token.",
+      "discovery": {
+        "entities": [
+          "diagnostic",
+          "player-experience.publication",
+          "viewer-ui.experience"
+        ],
+        "intents": [
+          "preview player experience export",
+          "diagnose player experience export",
+          "diagnosticar exportación Player Experience",
+          "read export compiler errors without submitting"
+        ],
+        "prerequisiteToolNames": [
+          "live_link__get_workspace_summary"
+        ],
+        "surfaces": [
+          "viewer-ui",
+          "workspace"
+        ]
+      },
+      "name": "live_link__preview_player_experience_v2",
+      "ownerToolCode": "live-link",
+      "title": "Preview Player Experience V2 export",
       "toolVersion": 1
     },
     {
@@ -1858,12 +1891,49 @@
       "ownerToolCode": "live-link",
       "title": "Create or edit a native Poll",
       "toolVersion": 1
+    },
+    {
+      "behavior": {
+        "approval": "always",
+        "effect": "persistent",
+        "permission": "write",
+        "preview": "required"
+      },
+      "description": "Create one Master, editable map and roster Instances, shared options and Send Frames and App → Game Events on one Screen. Match exact Image set keys and shared List Text IDs. Use project asset keys, Token prices and cooldowns in seconds. V2 requires a reviewed panel and compatible readers. One Studio Undo reverses the edit.",
+      "discovery": {
+        "entities": [
+          "interaction",
+          "viewer-ui.screen",
+          "viewer-ui.element",
+          "event"
+        ],
+        "intents": [
+          "create map targets",
+          "shared Send panel",
+          "interacciones de mapa",
+          "cajas y bocinas",
+          "interactive player roster"
+        ],
+        "prerequisiteToolNames": [
+          "live_link__get_viewer_screen",
+          "live_link__list_logic_resources",
+          "live_link__list_project_assets"
+        ],
+        "surfaces": [
+          "interactions",
+          "viewer-ui"
+        ]
+      },
+      "name": "live_link__create_target_panel",
+      "ownerToolCode": "live-link",
+      "title": "Create targeted Viewer Interactions",
+      "toolVersion": 1
     }
   ],
   "displayName": "AlterGard Live Link",
   "format": "altergard.agro.capability-index",
   "formatVersion": 1,
   "registrationId": "altergard.live-link.agro.v1",
-  "registrationRevision": 46,
+  "registrationRevision": 48,
   "toolCode": "live-link"
 }

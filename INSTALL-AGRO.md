@@ -40,6 +40,48 @@ Verify that `altergard-agro@altergard` appears as installed and enabled. Then as
 
 The package retains the local Codex Companion for compatibility with earlier versions. Studio's current connector neither starts nor requires it: the conversation happens in your external agent. Review and authorize the package hooks through Codex's normal flow; the Companion requires Node.js 20 or later and Codex available on PATH.
 
+### Preventing and recovering Codex OAuth failures
+
+Before first authorizing Agro or renewing a connection, run `codex --version`
+and check which executable the client uses: `Get-Command codex -All` in
+PowerShell, or `command -v codex` on macOS/Linux. If older installations or
+multiple paths exist, identify the executable that actually starts the client
+and update it through its official procedure before authorizing.
+Do not claim a minimum supported version without a compatibility test.
+
+Authorization created with an older CLI may need renewal even after updating
+the CLI or reinstalling the plugin. Starting another conversation does not
+renew OAuth by itself. If initialization fails, tools are missing or
+`No authorization support detected` appears, that message alone is not proof
+that Agro lacks OAuth support.
+
+1. Check the CLI version/path, enabled plugin and configured endpoint separately;
+   preserve the profile and do not install duplicate connections.
+2. With the updated CLI, use the client's normal authentication flow or
+   `codex mcp login altergard-agro`. The person completes browser authorization.
+   Do not repeatedly retry a failed attempt.
+3. If an incompatible earlier authorization is still being reused, explain that
+   only Agro in that profile will be disconnected and obtain confirmation before:
+
+   ```sh
+   codex mcp logout altergard-agro
+   codex mcp login altergard-agro
+   ```
+
+   Do not sign out of Codex itself or manually delete credentials or configuration.
+   Do not renew a working connection as a preventive step.
+4. Start a fresh connection/conversation and verify that initialization and tool
+   discovery complete without errors. Then list sessions, explicitly select the
+   correct project and perform a read.
+5. Record the CLI version/path, renewal, errors and checks actually completed,
+   without tokens, OAuth links or private data.
+
+Studio's “Connected” label and tool count do not prove that this chat has tools
+available or valid authorization. Counts can vary by version and context:
+do not use 59, 143 or any other fixed count as an acceptance requirement.
+If tools remain missing, report the failing layer; do not change projects,
+permissions or the server as a workaround.
+
 ## 2B. Claude Code
 
 With a recent version of Claude Code, run:

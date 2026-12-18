@@ -7,7 +7,7 @@ This public distribution contains only the client plugins, their portable skill
 and Codex's bundled companion. Studio and the product source repositories stay
 private. No GitHub account or access to those repositories is required.
 
-Codex plugin: **0.5.7+codex.20261210100841** · Claude Code plugin: **0.1.4**
+Codex plugin: **0.5.7+codex.20261217205144** · Claude Code plugin: **0.1.5**
 
 ## Instalar en Claude Code
 
