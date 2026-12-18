@@ -4,7 +4,7 @@ Generated from the canonical Agro registration. Runtime discovery and the active
 session remain authoritative; this reference must never be used to bypass missing
 tools, previews, approvals or permissions.
 
-Registration revision: 46; adapter: `0.44.0`.
+Registration revision: 48; adapter: `0.46.0`.
 
 Search this file for the user's intent or target surface. Read only the matching
 section, then discover and invoke the exact runtime tool.
@@ -182,6 +182,16 @@ Preview and create one Live Link interaction master from a Logic template. Optio
 - Read first: `live_link__get_poll`, `live_link__list_logic_resources`, `live_link__get_viewer_element`, `live_link__get_interaction`
 
 Reuse the Master and effective layout of a placed voting Instance. Create a sibling Instance, screen, Poll and closing Timer when present. Provide fixed options or optionSource with an Event or shared list. Use the Experience’s Game → App Event to open voting and an App → Game result Event with winnerFieldKey and optional voteIdResultFieldId. Use addWinnerField only on an unused signal-only Event. Keep variantKey stable on retry. Review the ballot and connections before applying. One Studio Undo reverses the edit.
+
+### Create targeted Viewer Interactions
+
+- Tool: `live_link__create_target_panel`
+- Effect: `persistent`; permission: `write`; preview: `required`
+- Use for: create map targets; shared Send panel; interacciones de mapa; cajas y bocinas; interactive player roster
+- Entities: interaction, viewer-ui.screen, viewer-ui.element, event
+- Read first: `live_link__get_viewer_screen`, `live_link__list_logic_resources`, `live_link__list_project_assets`
+
+Create one Master, editable map and roster Instances, shared options and Send Frames and App → Game Events on one Screen. Match exact Image set keys and shared List Text IDs. Use project asset keys, Token prices and cooldowns in seconds. V2 requires a reviewed panel and compatible readers. One Studio Undo reverses the edit.
 
 ### Trace an incoming Event through a Poll
 
@@ -482,6 +492,16 @@ Preview and create one Live Link interaction master from a Logic template. Optio
 
 Reuse the Master and effective layout of a placed voting Instance. Create a sibling Instance, screen, Poll and closing Timer when present. Provide fixed options or optionSource with an Event or shared list. Use the Experience’s Game → App Event to open voting and an App → Game result Event with winnerFieldKey and optional voteIdResultFieldId. Use addWinnerField only on an unused signal-only Event. Keep variantKey stable on retry. Review the ballot and connections before applying. One Studio Undo reverses the edit.
 
+### Create targeted Viewer Interactions
+
+- Tool: `live_link__create_target_panel`
+- Effect: `persistent`; permission: `write`; preview: `required`
+- Use for: create map targets; shared Send panel; interacciones de mapa; cajas y bocinas; interactive player roster
+- Entities: interaction, viewer-ui.screen, viewer-ui.element, event
+- Read first: `live_link__get_viewer_screen`, `live_link__list_logic_resources`, `live_link__list_project_assets`
+
+Create one Master, editable map and roster Instances, shared options and Send Frames and App → Game Events on one Screen. Match exact Image set keys and shared List Text IDs. Use project asset keys, Token prices and cooldowns in seconds. V2 requires a reviewed panel and compatible readers. One Studio Undo reverses the edit.
+
 ### Trace an incoming Event through a Poll
 
 - Tool: `live_link__diagnose_poll_flow`
@@ -588,6 +608,16 @@ Preview and atomically create, rename, duplicate, remove, group, and choose star
 - Read first: `live_link__list_viewer_experiences`
 
 Open a Viewer UI experience, screen or element using stable IDs without changing project data.
+
+### Preview Player Experience V2 export
+
+- Tool: `live_link__preview_player_experience_v2`
+- Effect: `none`; permission: `read`; preview: `none`
+- Use for: preview player experience export; diagnose player experience export; diagnosticar exportación Player Experience; read export compiler errors without submitting
+- Entities: diagnostic, player-experience.publication, viewer-ui.experience
+- Read first: `live_link__get_workspace_summary`
+
+Compile the saved default Viewer UI experience for publication and return exact export diagnostics. Requires a clean Cloud workspace and Game author access. Does not save project or asset metadata, submit, approve, publish, or issue a commit token.
 
 ### Query project relationships
 
@@ -705,6 +735,16 @@ Read bounded counts, current surface and persistence state for the active worksp
 - Entities: workspace.surface
 
 Open one registered Live Link workspace surface without changing project data.
+
+### Preview Player Experience V2 export
+
+- Tool: `live_link__preview_player_experience_v2`
+- Effect: `none`; permission: `read`; preview: `none`
+- Use for: preview player experience export; diagnose player experience export; diagnosticar exportación Player Experience; read export compiler errors without submitting
+- Entities: diagnostic, player-experience.publication, viewer-ui.experience
+- Read first: `live_link__get_workspace_summary`
+
+Compile the saved default Viewer UI experience for publication and return exact export diagnostics. Requires a clean Cloud workspace and Game author access. Does not save project or asset metadata, submit, approve, publish, or issue a commit token.
 
 ### Query product knowledge
 

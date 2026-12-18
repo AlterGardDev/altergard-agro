@@ -40,6 +40,48 @@ Verifica que aparece `altergard-agro@altergard`, instalado y habilitado. Despué
 
 El paquete conserva el Companion local de Codex para compatibilidad con versiones anteriores. El conector actual de Studio no lo inicia ni lo necesita: la conversación ocurre en tu agente externo. Los hooks del paquete se revisan y autorizan mediante el flujo normal de Codex; el Companion requiere Node.js 20 o superior y Codex disponible en PATH.
 
+### Prevención y recuperación de OAuth en Codex
+
+Antes de autorizar Agro por primera vez o renovar una conexión, ejecuta
+`codex --version` y comprueba qué ejecutable está usando el cliente:
+`Get-Command codex -All` en PowerShell, o `command -v codex` en macOS/Linux.
+Si hay instalaciones antiguas o varias rutas, identifica la que realmente inicia
+el cliente y actualízala mediante su procedimiento oficial antes de autorizar.
+No se establece una versión mínima sin una prueba de compatibilidad.
+
+Una autorización creada con una CLI antigua puede requerir renovación incluso
+después de actualizar la CLI o reinstalar el plugin. Abrir otra conversación
+no renueva OAuth por sí solo. Si la conexión no inicia, las herramientas faltan
+o aparece `No authorization support detected`, no concluyas únicamente por ese
+mensaje que Agro no admite OAuth.
+
+1. Verifica por separado la versión/ruta de la CLI, el plugin habilitado y el
+   endpoint configurado; conserva el perfil y no dupliques instalaciones.
+2. Con la CLI actualizada, utiliza la autenticación normal del cliente o
+   `codex mcp login altergard-agro`. La persona completa la autorización en el
+   navegador. No repitas indefinidamente un intento fallido.
+3. Si sigue reutilizando una autorización anterior incompatible, explica que se
+   desconectará solo Agro en ese perfil y solicita confirmación antes de ejecutar:
+
+   ```sh
+   codex mcp logout altergard-agro
+   codex mcp login altergard-agro
+   ```
+
+   No cierres la sesión general de Codex ni borres credenciales o configuraciones
+   manualmente. No renueves una conexión que ya funciona como paso preventivo.
+4. Inicia una conexión/conversación nueva y comprueba que la inicialización y
+   el listado de herramientas terminan sin errores. Después lista las sesiones,
+   selecciona explícitamente el proyecto correcto y realiza una lectura.
+5. Registra la versión y ruta de la CLI, la renovación realizada, los errores y
+   las comprobaciones efectivas, sin tokens, enlaces OAuth ni datos privados.
+
+El estado «Connected» y el número de herramientas del panel de Studio no prueban
+que este chat tenga herramientas disponibles ni una autorización válida. El
+número puede variar por versión y contexto: no uses 59, 143 ni otra cantidad
+fija como criterio de aceptación. Si todavía faltan herramientas, informa qué
+capa falló; no cambies proyectos, permisos o el servidor como atajo.
+
 ## 2B. Claude Code
 
 Con una versión reciente de Claude Code, ejecuta:
